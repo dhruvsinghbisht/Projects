@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description"
+    content="Northline is a small web studio that designs and builds clear, fast websites for growing businesses.">
+  <title>Northline — Websites that work as hard as you do</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="top">
+    <div class="wrap">
+      <nav class="nav" aria-label="Main">
+        <a class="logo" href="#home" aria-label="Northline home"><i>N</i>Northline</a>
+        <button class="burger" type="button" aria-label="Open navigation" aria-expanded="false"
+          aria-controls="links">☰</button>
+        <div class="links" id="links">
+          <a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+        </div>
+        <a class="btn btn-coral" href="#contact">Start a project</a>
+      </nav>
+      <section class="hero" id="home">
+        <div>
+          <span class="pill">Now booking projects for next quarter</span>
+          <h1>Websites that work as hard as you do.</h1>
+          <p class="sub">Northline is a small web studio. We plan, design and build clear, fast websites for growing
+            businesses, and we stay with you after launch.</p>
+          <div class="btns"><a class="btn btn-coral" href="#contact">Get a free quote</a><a class="btn btn-line"
+              href="#work">See our work</a></div>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="frame">
+            <div class="fbar"><i></i><i></i><i></i></div>
+            <div class="fbody">
+              <div class="side"><i></i><i></i><i></i><i></i></div>
+              <div class="main"><b>Your business, made clear.</b>
+                <div class="ln"></div>
+                <div class="ln s"></div>
+                <div class="tiles"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="chip">Launched in 6 weeks</div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <main>
+    <section class="sec" id="services">
+      <div class="wrap">
+        <h2>Everything your website needs, in one team.</h2>
+        <p class="sub">Pick a service to see what’s included. You can hire us for one, or for all three.</p>
+        <div class="tabs">
+          <div class="tablist" role="tablist" aria-label="Services">
+            <button class="tab" role="tab" id="t1" aria-selected="true" aria-controls="p1"><span>Strategy<small>Know
+                  what to build</small></span></button>
+            <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2"
+              tabindex="-1"><span>Design<small>Make it look right</small></span></button>
+            <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="p3"
+              tabindex="-1"><span>Development<small>Make it work well</small></span></button>
+          </div>
+          <div>
+            <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+              <h3>Find the focus.</h3>
+              <p>We start with your goals and your customers, then agree on what the site needs to do before anyone
+                opens a design tool.</p>
+              <ul>
+                <li>Goal and audience workshop</li>
+                <li>Content plan</li>
+                <li>Sitemap and page structure</li>
+                <li>Clear project scope</li>
+              </ul>
+            </div>
+            <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+              <h3>Make it matter.</h3>
+              <p>Simple, confident layouts and a visual style that feels like your business, not like a template.</p>
+              <ul>
+                <li>Brand look and feel</li>
+                <li>Page layouts</li>
+                <li>Mobile-first design</li>
+                <li>Reusable design system</li>
+              </ul>
+            </div>
+            <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+              <h3>Build it right.</h3>
+              <p>Fast, accessible code that works on every screen, with tools that let your team edit content without
+                calling us.</p>
+              <ul>
+                <li>Responsive front-end</li>
+                <li>Accessibility checks</li>
+                <li>Speed and SEO basics</li>
+                <li>Easy content editing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec cases" id="work">
+      <div class="wrap">
+        <h2>Recent concept work.</h2>
+        <p class="sub">Two projects that show how we turn a clear idea into something people can use.</p>
+        <article class="case">
+          <div class="vis one">
+            <div class="page" role="img" aria-label="Illustration of a website"><b>Make room for good work.</b><i></i><i
+                style="width:55%"></i>
+              <div class="row"><span></span><span></span></div>
+            </div>
+          </div>
+          <div><span class="tag">Website · 2025</span>
+            <h3>Fieldwork Journal</h3>
+            <p>An editorial website for writers and artists who want their work to be read slowly, not skimmed.</p>
+            <ul>
+              <li>Art direction and page design</li>
+              <li>Reading-first typography</li>
+              <li>Fast, lightweight build</li>
+            </ul>
+          </div>
+        </article>
+        <article class="case flip">
+          <div class="vis two">
+            <div class="phone" role="img" aria-label="Illustration of a mobile app">
+              <div class="scr"><b>Your day, in balance.</b>
+                <div class="ring"></div><i></i><i style="width:60%"></i>
+              </div>
+            </div>
+          </div>
+          <div><span class="tag">Mobile app · 2025</span>
+            <h3>Daywell</h3>
+            <p>A calm daily planner that helps people fit work, rest and the rest of life into one clear view.</p>
+            <ul>
+              <li>Product and interface design</li>
+              <li>Simple daily check-in flow</li>
+              <li>Prototype ready for testing</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec" id="process">
+      <div class="wrap">
+        <h2>A simple process, no surprises.</h2>
+        <p class="sub">You’ll always know what happens next and who is doing it.</p>
+        <div class="steps">
+          <div class="step">
+            <h3>Listen</h3>
+            <p>We learn about your business, your customers and what success looks like.</p>
+          </div>
+          <div class="step">
+            <h3>Plan</h3>
+            <p>We agree on priorities, pages and a timeline before design starts.</p>
+          </div>
+          <div class="step">
+            <h3>Create</h3>
+            <p>We design and build in small steps, and you review each one.</p>
+          </div>
+          <div class="step">
+            <h3>Launch</h3>
+            <p>We test on real devices, go live, and keep supporting you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="faq" style="padding-top:0">
+      <div class="wrap">
+        <h2>Questions people ask us.</h2>
+        <div class="faq">
+          <details open>
+            <summary>How long does a project take?</summary>
+            <p>Most websites take four to eight weeks, depending on size and how quickly we get feedback and content.
+            </p>
+          </details>
+          <details>
+            <summary>Do you work with small businesses?</summary>
+            <p>Yes. Small and growing businesses are who we like working with most, and we scope every project to fit
+              your budget.</p>
+          </details>
+          <details>
+            <summary>Can I edit the site myself afterwards?</summary>
+            <p>Yes. We set up simple editing tools and show your team how to use them.</p>
+          </details>
+          <details>
+            <summary>What happens after launch?</summary>
+            <p>We stay available for fixes, updates and improvements, either as needed or on a monthly plan.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap cgrid">
+        <div>
+          <h2>Tell us about your project.</h2>
+          <p class="sub">Share a few details and we’ll reply within two working days with next steps and a rough quote.
+          </p>
+        </div>
+        <div class="form" id="form">
+          <div class="two">
+            <label>Your name<input id="n" type="text" autocomplete="name" placeholder="Priya Sharma"></label>
+            <label>Email<input id="e" type="email" autocomplete="email" placeholder="you@company.com"></label>
+          </div>
+          <label>What do you need?
+            <select id="k">
+              <option>A new website</option>
+              <option>A website redesign</option>
+              <option>A web or mobile app</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>About your project<textarea id="m"
+              placeholder="A few lines about your business and what you want to achieve."></textarea></label>
+          <button class="btn btn-coral" type="button" id="send">Send message</button>
+          <p class="note">This opens your email app with the message filled in.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="fgrid">
+        <div><a class="logo" href="#home"><i>N</i>Northline</a>
+          <p>An independent web studio making clear, useful websites.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#process">Process</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@northline.studio">hello@northline.studio</a></li>
+            <li><a href="#contact">Start a project</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy"><span>© 2026 Northline Studio</span><a href="#home">Back to top</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
