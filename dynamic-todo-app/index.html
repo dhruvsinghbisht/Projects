@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Tasks — To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Daily Tasks home">
+        <span class="brand-mark">✓</span>
+        <span>daily<span class="brand-light">tasks</span></span>
+      </a>
+      <span class="today" id="today"></span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">YOUR PERSONAL SPACE</p>
+      <h1>Make today<br><span>count.</span></h1>
+      <p class="intro-copy">A little progress each day adds up to big results.</p>
+    </section>
+
+    <section class="task-panel" aria-label="Task manager">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">TASK MANAGER</p>
+          <h2>My tasks <span id="task-count" class="count">0</span></h2>
+        </div>
+        <button class="clear-button" id="clear-completed" type="button">Clear completed</button>
+      </div>
+
+      <form class="task-form" id="task-form">
+        <label class="sr-only" for="task-input">Add a task</label>
+        <input id="task-input" type="text" placeholder="What do you need to do?" maxlength="100" autocomplete="off"
+          required>
+        <button type="submit" class="add-button"><span aria-hidden="true">+</span> Add task</button>
+      </form>
+
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button class="filter active" data-filter="all" type="button">All <span id="all-count">0</span></button>
+        <button class="filter" data-filter="active" type="button">In progress <span id="active-count">0</span></button>
+        <button class="filter" data-filter="completed" type="button">Completed <span
+            id="completed-count">0</span></button>
+      </div>
+
+      <ul class="task-list" id="task-list" aria-live="polite"></ul>
+      <div class="empty-state" id="empty-state">
+        <div class="empty-icon">✓</div>
+        <h3>Nothing on your list yet</h3>
+        <p>Add your first task above and get moving.</p>
+      </div>
+
+      <footer class="panel-footer">
+        <span id="remaining-text">You're all caught up.</span>
+        <span class="saved-note"><span class="saved-dot"></span> Saved on this device</span>
+      </footer>
+    </section>
+
+    <p class="page-note">Keep it simple. Keep showing up.</p>
+  </main>
+</body>
+
+</html>
